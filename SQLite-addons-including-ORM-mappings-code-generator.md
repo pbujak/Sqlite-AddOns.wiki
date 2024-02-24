@@ -4,6 +4,12 @@ The _sqlite_stub_maker_ tool can be used to generate a SQLite database stub and 
 ## sqlite_stub_maker
 It is a command line tool, that parses SQL script with DDL commands creating tables, views, indexes and triggers. The SQL script can contain also unit-tests for triggers, in this case can be for example INSERT/DELETE commands related to views with INSTEAD OF triggers. 
 
+**Usage:**
+
+`
+sqlite_stub_maker sql_ddl_script.sql -o target_stub_database.db3 -c code_generation_directory
+`
+
 This kind of SQL provides the following extensions, that can be useful in unit tests:
 * Assertions - when the condition is not satisied the error is generated:
 
@@ -22,6 +28,17 @@ This kind of SQL provides the following extensions, that can be useful in unit t
 The first line of SQL script should have an --#include-orm-mappings metacommand to include XML file with ORM mappings between database and C++ code.
 
 `--#include-orm-mappings "orm-mappings.xml"`
+
+The XML file should have the following structure:
+`
+<orm-mappings [namespace="C++Namespace"]>
+
+   <table name="TableName" class="C++ClassName">
+
+   </table>
+
+</orm-mappings>
+`
 
 
 

@@ -18,4 +18,10 @@ This kind of SQL provides the following extensions, that can be useful in unit t
 **Both variables and assertions cannot be used inside triggers.**
 
 
+***
+The first line of SQL script should have an --#include-orm-mappings metacommand to include XML file with ORM mappings between database and C++ code.
+
+`--#include-orm-mappings "orm-mappings.xml"`
+
+
 

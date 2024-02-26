@@ -37,6 +37,12 @@ The XML file should have the following structure:
 2. The SQL file is loaded into memory by function _loadSqlScript_ (sources _load_sql_script.*_ ). The metacommand --#include_orm_mappings is parsed inside.
 3. The XML file with ORM mappings is loaded by function _loadOrmMappings_ (sources _load_orm_mappings.*_, _xml_node*.*_ ).
 4. The in-memory SQLite database is created while parsing the previously loaded SQL script using function _buildSqliteDatabase_ ( sources _build_sqlite_database.*_, _split_sql_into_commands.*_, _sql_engine.*_, _sql_lint.*_ ).
->
-* The SQL is splitted into particular SQL commands (comment blocks are skipped).
-* 
+
+* The SQL is splitted into particular SQL commands (comment blocks are skipped) - at the same time the next command is taken.
+* The just taken SQL command is pushed into SQL engine _SqlEngine_. The engine executes command regarding variables, assertions and assignments. But in case of view creation the correctness of accompanying SELECT is additionally checked in special manner, because SQLite does not check it itself as early as needed.
+* After executing the SQL command the lint is executed (_SqlLint_) to generate warnings related to common mistakes.
+* The final state of database is check by lint at the end of the process.
+
+5. The ORM mappings resolution against in-memory SQLite database is performed by _resolveOrmMappings_ (sources _resolve_orm_mappings.*_ ) in order to check consistency between database and ORM mappings XML and detect type of fields.
+6. The in-memory database is dumped into target file.
+7. The target code is generated

@@ -8,11 +8,11 @@ sqlite_stub_maker sql_ddl_script.sql -o target_stub_database.db3 -c code_generat
 `
 
 This kind of SQL provides the following extensions, that can be useful in unit tests:
-* Assertions - when the condition is not satisied the error is generated:
+* **Assertions** - when the condition is not satisied the error is generated:
 
 `ASSERT SELECT COUNT(*) FROM MyDataTable > 0;`
 
-* Variables - the T-SQL like variable can hold the result from the previous command and be later used in the next one.
+* **Variables** - the T-SQL like variable can hold the result from the previous command and be later used in the next one.
 
 `SET @id = SELECT ID FROM Table2 ORDER BY ID DESC LIMIT 1;`
 

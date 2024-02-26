@@ -31,6 +31,7 @@ The first line of SQL script should have an --#include-orm-mappings metacommand 
 
 The XML file should have the following structure:
 
+
 <orm-mappings 
     <!--
     Description: 

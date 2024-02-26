@@ -28,3 +28,5 @@ The first line of SQL script should have an --#include-orm-mappings metacommand 
 
 The XML file should have the following structure:
 ![orm-mappings](https://github.com/pbujak/Sqlite-AddOns/assets/9470346/aa69e9e9-a2e4-43ff-b058-e97f464a172a)
+
+**Both SQL and XML could be found in code subdirectory _sqlite_addon_examples_**

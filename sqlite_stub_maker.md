@@ -34,5 +34,5 @@ The XML file should have the following structure:
 ***
 ## The internal leverage
 1. The _main_ function in _sqlite_stub_maker.cpp_ parses arguments (classes _arguments.hpp_, _arguments.cpp_ ).
-2. The SQL file is loaded into memory by function _loadSqlScript_ (classes _load_sql_script.hpp_, _load_sql_script.cpp ).
-
+2. The SQL file is loaded into memory by function _loadSqlScript_ (classes _load_sql_script.hpp_, _load_sql_script.cpp_ ). The metacommand --#include_orm_mappings is parsed inside.
+3. The XML file with ORM mappings is loaded by function _loadOrmMappings_ (classes _load_orm_mappings.hpp_, _load_orm_mappings.cpp_, _xml_node*.hpp_, _xml_node*.cpp_ ).

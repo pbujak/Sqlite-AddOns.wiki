@@ -31,50 +31,7 @@ The first line of SQL script should have an --#include-orm-mappings metacommand 
 
 The XML file should have the following structure:
 
-***
-<orm-mappings 
-    <!--
-    Description: 
-    Define the ORM mappings root.
 
-    Attributes:
-    - namespace (optional): The C++ namespace for which ORM mappings are defined. If not provided, the mappings will be considered for the default namespace "Database".
-    -->
-    >
-
-    <table name="Name" class="C++Class">
-        <!--
-        Description:
-        Define ORM mapping for a specific table/view within the C++ namespace.
-
-        Attributes:
-        - name: The name of the table/view.
-        - class: The corresponding C++ record class associated with the table/view.
-        -->
-
-		<column
-			<!--
-			Description: 
-			Define ORM mapping column to field. ID is handled automatically, so should not be taken into consideration into this XML.
-
-			Attributes:
-			- name: The column name.
-			- field: The corresponding C++ record class member
-			- notnull (optional): Is valid ONLY in case of views. Tells, if the field has NULL values allowed, in case of tables it is determined automatically. Allowed values: 0,1,yes,no,true,false (case insensitive)
-			
-			-->
-		>
-
-        <!-- 
-        Example:
-        <column name="Address" field="m_address" />
-		<column name="Location" field="m_location" notnull="TRUE" />
-        -->
-    </table>
-
-    <!-- Add additional <table> elements for more mappings within the same namespace. -->
-
-</orm-mappings>
 
 
 

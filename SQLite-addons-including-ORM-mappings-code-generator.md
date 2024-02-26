@@ -1,3 +1,6 @@
+
+![orm-mappings](https://github.com/pbujak/Sqlite-AddOns/assets/9470346/df205975-5fd7-4739-951f-b4cdb5e78bf2)
+![orm-mappings](https://github.com/pbujak/Sqlite-AddOns/assets/9470346/3b2095af-ca90-4b54-910e-115b9c93cd20)
 # Abstract
 The _sqlite_stub_maker_ tool can be used to generate a SQLite database stub and C++ code stubs related to ORM mappings defined in an XML as input. In order the _sqlite_wrapper_ is a library, an intermediate layer between _sqlite3_ itself and client applications.
 

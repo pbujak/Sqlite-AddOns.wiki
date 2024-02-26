@@ -30,7 +30,7 @@ The first line of SQL script should have an --#include-orm-mappings metacommand 
 `--#include-orm-mappings "orm-mappings.xml"`
 
 The XML file should have the following structure:
-`
+
 <orm-mappings 
     <!--
     Description: 
@@ -75,7 +75,7 @@ The XML file should have the following structure:
 
 </orm-mappings>
 
-`
+
 
 
 

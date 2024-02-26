@@ -29,11 +29,11 @@ The first line of SQL script should have an --#include-orm-mappings metacommand 
 The XML file should have the following structure:
 ![orm-mappings](https://github.com/pbujak/Sqlite-AddOns/assets/9470346/aa69e9e9-a2e4-43ff-b058-e97f464a172a)
 
-**Both SQL and XML could be found in code subdirectory _sqlite_addon_examples_**.
+**Both SQL and XML could be found in code subdirectory [_sqlite_addon_examples_](https://github.com/pbujak/Sqlite-AddOns/blob/main/sqlite_addon_examples)**.
 
 ***
 ## The internal leverage
-1. The _main_ function in _sqlite_stub_maker.cpp_ parses arguments (sources _arguments.*_ ).
+1. The _main_ function in _[sqlite_stub_maker.cpp](https://github.com/pbujak/Sqlite-AddOns/blob/main/sqlite_stub_maker/src/sqlite_stub_maker.cpp)_ parses arguments (sources _arguments.*_ ).
 2. The SQL file is loaded into memory by function _loadSqlScript_ (sources _load_sql_script.*_ ). The metacommand --#include_orm_mappings is parsed inside.
 3. The XML file with ORM mappings is loaded by function _loadOrmMappings_ (sources _load_orm_mappings.*_, _xml_node*.*_ ).
 4. The in-memory SQLite database is created while parsing the previously loaded SQL script using function _buildSqliteDatabase_ ( sources _build_sqlite_database.*_, _split_sql_into_commands.*_, _sql_engine.*_, _sql_lint.*_ ).
@@ -46,3 +46,4 @@ The XML file should have the following structure:
 5. The ORM mappings resolution against in-memory SQLite database is performed by _resolveOrmMappings_ (sources _resolve_orm_mappings.*_ ) in order to check consistency between database and ORM mappings XML and detect type of fields.
 6. The in-memory database is dumped into target file.
 7. The target code is generated
+> * The C++ source template (so called "metasource") is located in file _[code_gen_template.hpp](https://github.com/pbujak/Sqlite-AddOns/blob/main/sqlite_stub_maker/resources/code_gen_template.hpp)_. But before compilation it is translated by the [prebuild.sh](https://github.com/pbujak/Sqlite-AddOns/blob/main/sqlite_stub_maker/prebuild.sh) script into the [gen/code_gen_template_i.hpp](https://github.com/pbujak/Sqlite-AddOns/blob/main/sqlite_stub_maker/src/gen/code_gen_template_i.hpp) file, that is directly used by compiler. But this step is platform dependent, on Windows it could be managed differently.

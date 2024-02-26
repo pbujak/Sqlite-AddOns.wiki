@@ -32,4 +32,6 @@ The XML file should have the following structure:
 **Both SQL and XML could be found in code subdirectory _sqlite_addon_examples_**.
 
 ***
-## The code structure
+## The internal leverage
+1. The _main_ function in _sqlite_stub_maker.cpp_ parses arguments (classes _arguments.hpp_, _arguments.cpp_ ).
+2. The SQL file is loaded into memory by function _loadSqlScript_ (classes _load_sql_script.hpp_, _load_sql_script.cpp ).

@@ -7,6 +7,6 @@ In Linux it is compiled to the shared library _libsqlite_wrapper.so_, in Windows
 The interfaces could be located in the following file:
 * [i_database.hpp](https://github.com/pbujak/Sqlite-AddOns/blob/main/sqlite_wrapper/src/i_database.hpp) - The handle to the open database.
 * [i_database_template.hpp](https://github.com/pbujak/Sqlite-AddOns/blob/main/sqlite_wrapper/src/i_database_template.hpp) - The wrapper of the database template. Is should be provided by the client calling the _openDatabase_ function.
-* [i_table_accessor.hpp](https://github.com/pbujak/Sqlite-AddOns/blob/main/sqlite_wrapper/src/i_table_accessor.hpp) - The handle to the open table.
-* [i_query.hpp](https://github.com/pbujak/Sqlite-AddOns/blob/main/sqlite_wrapper/src/i_query.hpp) - The handle to the open query.
+* [i_table_accessor.hpp](https://github.com/pbujak/Sqlite-AddOns/blob/main/sqlite_wrapper/src/i_table_accessor.hpp) - The handle to the open table. It should not be used directly but by template class _DbTable_.
+* [i_query.hpp](https://github.com/pbujak/Sqlite-AddOns/blob/main/sqlite_wrapper/src/i_query.hpp) - The handle to the open query. It should not be used directly but by template class _DbQuery_.
 * [i_record_wrapper.hpp](https://github.com/pbujak/Sqlite-AddOns/blob/main/sqlite_wrapper/src/i_record_wrapper.hpp) - The interface passed to appropriate functions related to record. It is implicitely implemented by appropriate templates.

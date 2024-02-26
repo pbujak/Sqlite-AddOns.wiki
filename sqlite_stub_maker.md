@@ -1,4 +1,4 @@
-## 
+## The stub database and C++ code generator
 It is a command line tool, that parses SQL script with DDL commands creating tables, views, indexes and triggers. The SQL script can contain also unit-tests for triggers, in this case can be for example INSERT/DELETE commands related to views with INSTEAD OF triggers. 
 
 **Usage:**

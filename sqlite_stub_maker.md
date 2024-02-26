@@ -37,5 +37,6 @@ The XML file should have the following structure:
 2. The SQL file is loaded into memory by function _loadSqlScript_ (sources _load_sql_script.*_ ). The metacommand --#include_orm_mappings is parsed inside.
 3. The XML file with ORM mappings is loaded by function _loadOrmMappings_ (sources _load_orm_mappings.*_, _xml_node*.*_ ).
 4. The in-memory SQLite database is created while parsing the previously loaded SQL script using function _buildSqliteDatabase_ ( sources _build_sqlite_database.*_, _split_sql_into_commands.*_, _sql_engine.*_, _sql_lint.*_ ).
+>
 * The SQL is splitted into particular SQL commands (comment blocks are skipped).
 * 

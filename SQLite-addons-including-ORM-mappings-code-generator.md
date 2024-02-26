@@ -31,8 +31,8 @@ The first line of SQL script should have an --#include-orm-mappings metacommand 
 `--#include-orm-mappings "orm-mappings.xml"`
 
 The XML file should have the following structure:
+![orm-mappings](https://github.com/pbujak/Sqlite-AddOns/assets/9470346/aa69e9e9-a2e4-43ff-b058-e97f464a172a)
 
-![orm-mappings](https://github.com/pbujak/Sqlite-AddOns/assets/9470346/df205975-5fd7-4739-951f-b4cdb5e78bf2)
 
 
 
